@@ -31,6 +31,6 @@ add_library(silkpre
     silkpre/sha256.c
     silkpre/sha256.h
 )
-target_include_directories(silkpre PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_include_directories(silkpre PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} ${CATEGORY_MAIN_DIR})
 target_link_libraries(silkpre PUBLIC intx::intx secp256k1 PRIVATE ethash::keccak ff gmp)
 set_property(TARGET silkpre PROPERTY CXX_STANDARD 20)

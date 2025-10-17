@@ -20,6 +20,7 @@
 
 #include <algorithm>
 #include <bit>
+#include <category/core/char_traits.hpp>
 #include <cstring>
 #include <limits>
 
